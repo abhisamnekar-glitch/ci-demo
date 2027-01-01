@@ -19,7 +19,7 @@ WeatherInfo WeatherAnalyzer::getWeatherInfo() const {
 }
 
 bool WeatherAnalyzer::isGoodForOutdoorActivities() const {
-    return m_weatherData.temperature > 15.0 && m_weatherData.windSpeed < 10.0;
+    return m_weatherData.temperature > 25.0 && m_weatherData.windSpeed < 10.0;
 }
 
 bool WeatherAnalyzer::isHighWindWarning() const {
